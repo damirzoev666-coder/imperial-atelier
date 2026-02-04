@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>IMPERIAL | Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Специфичные стили для Главной */
+        .hero {
+            height: 90vh; /* Высота почти во весь экран */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1593032465175-481ac7f401a0?q=80&w=2000') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero-content h1 { font-size: 50px; color: #fff; margin-bottom: 20px; }
+        .hero-content p { font-size: 18px; color: #ccc; max-width: 600px; margin: 0 auto; }
+        
+        .features { display: flex; gap: 20px; justify-content: space-between; text-align: center; }
+        .feature-box { background: #111; padding: 40px; flex: 1; border: 1px solid #222; }
+        .feature-box i { font-size: 30px; color: var(--gold); margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Imperial <span>Atelier</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="price.html">Цены и Услуги</a></li>
+                <li><a href="gallery.html">Галерея</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="gold-label">Premium Bespoke Service</span>
+                <h1>Искусство <br> быть собой</h1>
+                <p>Индивидуальный пошив мужских костюмов по технологии Bespoke в центре Москвы. Английские традиции, итальянские ткани.</p>
+                <div class="hero-stats">
+                    <span><b>15+</b> лет опыта</span>
+                    <span><b>3000+</b> костюмов</span>
+                </div>
+            </div>
+
+            <div class="hero-form-box">
+                <h3>Запись на визит</h3>
+                <p>Оставьте контакты, и мастер свяжется с вами</p>
+                <form>
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="+7 (_) _-_-_" required>
+                    <button type="submit" class="form-btn">Забронировать примерку</button>
+                </form>
+                <span class="form-note">* Мы уважаем вашу конфиденциальность</span>
+            </div>
+        </div>
+    </section>
+    </section>
+    <section class="about-premium">
+        <div class="about-content">
+            <div class="about-text-side">
+                <span class="subtitle">Наша история</span>
+                <h2>Традиции и философия</h2>
+                <p>Основанное в 2010 году, наше ателье объединило лучших портных, чья страсть к своему делу превращает каждый отрез ткани в произведение искусства.</p>
+                <p>Мы верим, что костюм — это не просто одежда, а отражение характера. Поэтому мы используем только натуральные ткани и ручную работу, сохраняя каноны классического пошива.</p>
+                <div class="signature">Imperial Heritage</div>
+            </div>
+            <div class="about-image-side">
+                <img src="about.jpg" alt="Процесс пошива">
+                <div class="image-overlay-box">Since 2010</div>
+            </div>
+        </div>
+    </section>
+    <section class="container">
+        <h2 class="section-title">Почему мы</h2>
+        <div class="features">
+            <div class="feature-box">
+                <i class="fas fa-ruler-combined"></i>
+                <h3>50+ мерок</h3>
+                <p>Учитываем каждую особенность вашей фигуры для идеальной посадки.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-gem"></i>
+                <h3>Премиум ткани</h3>
+                <p>Работаем только с Loro Piana, Zegna и Scabal.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-clock"></i>
+                <h3>60 часов</h3>
+                <p>Столько ручного труда уходит на создание одного пиджака.</p>
+            </div>
+        </div>
+    </section>
+    <section class="fabrics-premium">
+        <div class="container">
+            <div class="section-header">
+                <span class="gold-label">Эксклюзив</span>
+                <h2>Ткани с мировым именем</h2>
+            </div>
+            <div class="fabrics-grid">
+                <div class="fabric-card">
+                    <div class="icon">💎</div> <h4>Loro Piana</h4>
+                    <p>Легендарная шерсть из Северной Италии. Идеальный выбор для деловых костюмов, которые не мнутся в течение дня.</p>
+                </div>
+                <div class="fabric-card">
+                    <div class="icon">👔</div>
+                    <h4>Scabal</h4>
+                    <p>Бескомпромиссное качество из Англии. Ткани, которые выбирают президенты и голливудские актеры.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="process-detailed">
+        <div class="container">
+            <h2 class="section-title">5 шагов к вашему идеальному костюму</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="step-badge">Шаг 01</span>
+                        <h3>📏 Снятие мерок и эскиз</h3>
+                        <p>Обсуждаем фасон, выбираем ткань из 5000+ образцов и снимаем более 30 анатомических параметров.</p>
+                    </div>
+                </div>
+    
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="step-badge">Шаг 02</span>
+                        <h3>✍️ Создание лекал</h3>
+                        <p>На базе ваших мерок мастер строит индивидуальную выкройку. Мы не используем типовые шаблоны.</p>
+                    </div>
+                </div>
+    
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="step-badge">Шаг 03</span>
+                        <h3>✂️ Раскрой и сборка</h3>
+                        <p>Ткань кроится вручную. Собирается "черновой" каркас костюма на живую нитку для первой примерки.</p>
+                    </div>
+                </div>
+    
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="step-badge">Шаг 04</span>
+                        <h3>🪡 Промежуточные примерки</h3>
+                        <p>Проводим 2-3 встречи для уточнения посадки. Костюм буквально "вытачивается" по вашей фигуре.</p>
+                    </div>
+                </div>
+    
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="step-badge">Шаг 05</span>
+                        <h3>✨ Финальная отделка</h3>
+                        <p>Ручная обметка петель, установка фурнитуры и итоговая паровая обработка перед выдачей.</p>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo">Imperial <span>Atelier</span></div>
+                <p>Создаем мужской гардероб, который говорит о вашем статусе без лишних слов. Английское качество в центре Москвы.</p>
+            </div>
+
+            <div class="footer-contacts">
+                <h4>Связаться с нами</h4>
+                <p>📍 Пресненская наб. 12, Москва-Сити</p>
+                <p>📞 +7 (495) 000-00-00</p>
+                <p>✉️ info@imperial-bespoke.ru</p>
+            </div>
+
+            <div class="footer-hours">
+                <h4>График работы</h4>
+                <p>Пн — Пт: 10:00 – 21:00</p>
+                <p>Сб — Вс: 11:00 – 19:00</p>
+                <p style="font-size: 12px; color: #555;">* По предварительной записи</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 IMPERIAL ATELIER. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>IMPERIAL | Цены</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Таблица цен */
+        .price-list { width: 100%; border-collapse: collapse; margin-top: 30px; }
+        .price-list th { text-align: left; color: var(--gold); border-bottom: 1px solid var(--gold); padding: 15px; font-family: 'Playfair Display'; font-size: 20px;}
+        .price-list td { padding: 20px 15px; border-bottom: 1px solid #222; color: #ccc; }
+        .price-list tr:hover { background: #111; }
+        .price-tag { text-align: right; color: #fff; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Imperial <span>Atelier</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html" class="active">Цены и Услуги</a></li>
+                <li><a href="gallery.html">Галерея</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h1 class="section-title">Прайс-лист</h1>
+        <p style="text-align: center; max-width: 600px; margin: 0 auto 50px;">
+            Стоимость изделий зависит от выбранной ткани. Мы предлагаем три категории материалов: 
+            Standard (Италия), Premium (Англия) и Exclusive (Vicuna/Cashmere).
+        </p>
+
+        <table class="price-list">
+            <thead>
+                <tr>
+                    <th>Наименование услуги</th>
+                    <th>Срок пошива</th>
+                    <th class="price-tag">Стоимость</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Костюм-двойка (Bespoke)</td>
+                    <td>4-6 недель</td>
+                    <td class="price-tag">от 120 000 ₽</td>
+                </tr>
+                <tr>
+                    <td>Костюм-тройка (с жилетом)</td>
+                    <td>5-7 недель</td>
+                    <td class="price-tag">от 145 000 ₽</td>
+                </tr>
+                <tr>
+                    <td>Смокинг классический</td>
+                    <td>5 недель</td>
+                    <td class="price-tag">от 135 000 ₽</td>
+                </tr>
+                <tr>
+                    <td>Пальто (Кашемир)</td>
+                    <td>6 недель</td>
+                    <td class="price-tag">от 180 000 ₽</td>
+                </tr>
+                <tr>
+                    <td>Сорочка по меркам</td>
+                    <td>2 недели</td>
+                    <td class="price-tag">от 15 000 ₽</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="text-align: center;">
+            <a href="#" class="btn">Скачать полный каталог PDF</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 IMPERIAL ATELIER. Москва, Пресненская наб. 12</p>
+    </footer>
+
+</body>
+</html>
