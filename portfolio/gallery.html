@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>IMPERIAL | Галерея работ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+        .gallery-item {
+            height: 400px;
+            background: #111;
+            border: 1px solid #222;
+            overflow: hidden;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .gallery-item:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Imperial <span>Atelier</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Цены и Услуги</a></li>
+                <li><a href="gallery.html" class="active">Галерея</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">Наши работы</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="suit1.jpg" alt="Костюм 1"></div>
+            <div class="gallery-item"><img src="suit2.jpg" alt="Костюм 2"></div>
+            <div class="gallery-item"><img src="suit3.jpg" alt="Костюм 3"></div>
+        </div>
+    </section>
+</body>
+</html>
